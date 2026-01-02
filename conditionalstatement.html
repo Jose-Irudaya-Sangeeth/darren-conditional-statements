@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional statement</title>
+</head>
+<body>
+    <h1>conditional statement</h1>
+    <script>
+            let name = "darren"; //string
+            //let age = 12; //integer
+            let percentage = 90.5; //float
+
+            //console.log(name,age,percentage); // print the output
+
+            //conditional statement
+            // 1. if
+            // 2. if else
+            // 3. else if
+
+            // task 1
+            // mark is greater than AND equal to 80 ( A Grade )
+            // mark is greater than and equal 60 AND less than 80 ( B Grade )
+            // mark is greater than and equal to 40 AND less than 60 ( C Grade )
+            // mark is less than 40 ( F Grade ) 
+
+            // 1. alert 2. confirm 3. prompt
+            //alert("hai darren");
+            //confirm("hai darren");
+            //prompt("hai darren");
+
+            let mark = prompt("Enter your Mark");
+
+            if(mark >= 80)
+            {
+                console.log("A Grade");
+            }
+            else if(mark >= 60 && mark < 80 )
+            {
+                console.log("B grade")
+            }
+            else if(mark >= 40 && mark < 60)
+            {
+                console.log("C Grade")
+            }
+            else
+            {
+                console.log("F Grade")
+            }
+
+
+            // task 2 to find even or odd
+
+            let num = prompt("Enter a number") ;
+
+            if(num%2 == 0)                 
+            {
+                console.log("even number");
+            }
+            else
+            {
+                console.log("odd number");
+            }
+
+
+            // task 3 
+
+            let time = prompt("Enter a time");
+
+            if(time >= 6 && time < 12 )
+            {
+                console.log("Morning");
+            }
+            else if(time >= 12 && time < 18 )
+            {
+                console.log("Afternoon")
+            }
+            else if(time >= 18 && mark < 24)
+            {
+                console.log("Evening")
+            }
+            else
+            {
+                console.log("Mid night")
+            }
+
+
+    </script>
+</body>
+</html>
